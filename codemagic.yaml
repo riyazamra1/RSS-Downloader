@@ -11,7 +11,7 @@ workflows:
       branch_patterns:
         - pattern: main
           include: true
-      cancel_previous_builds: true
+      cancel_previous_builds: false
 
     scripts:
       - name: Verify Android project
