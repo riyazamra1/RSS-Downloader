@@ -1,8 +1,7 @@
 name: Android Debug APK
 
 on:
-  push:
-    branches: [main]
+  # Manual fallback only; android-apk.yml is the canonical push/release build.
   workflow_dispatch:
 
 permissions:
@@ -35,4 +34,4 @@ jobs:
         with:
           name: rss-downloader-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
-          retention-days: 7
+          retention-days: 3
